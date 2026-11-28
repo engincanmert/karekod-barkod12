@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.ORNEK-ALAN-ADI.com/sitemap.xml
